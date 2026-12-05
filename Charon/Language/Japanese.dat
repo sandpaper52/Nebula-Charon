@@ -1,7 +1,7 @@
 "role.charon.name" : "カロン"
 "role.charon.short" : "カ"
 "role.charon.blurb" : "暗澹たる渡し守"
-"teams.charon" : "カロン陣営"
+"teams.charon" : "カロン"
 "end.charon" : "カロンの勝利%EXTRA%"
 "role.charon.doc" : "偽装死して幽霊になり、偽装死体から離れてステュクスをためる第三陣営の役職です。"
 "role.charon.winCond" : "ゲーム終了時、ステュクスが勝利に必要な量以上なら、カロンが勝利を奪います。偽装死中は勝利できますが、死亡が確定すると勝利できません。"
